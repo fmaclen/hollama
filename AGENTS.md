@@ -32,7 +32,6 @@ Keep the description to a few short sentences: what the feature or problem is,
 and how the change solves it, at a high level. File-by-file detail belongs in
 the diff.
 
-When the UI changes, show it with screenshots. `gh` can't upload images, so
-commit them to a `pr-assets/<branch>` branch with `git hash-object`,
-`git mktree` and `git commit-tree`, push that commit, and embed
-`https://raw.githubusercontent.com/fmaclen/hollama/<sha>/<file>.png`.
+When the UI changes, show it with screenshots. Upload them with `gh`'s
+`--attach` flag, which rewrites `./before.png` in the body to the uploaded
+image: `gh pr edit <number> --body-file body.md --attach ./before.png`.
