@@ -14,6 +14,7 @@ export interface Message {
 	knowledge?: Knowledge;
 	context?: number[];
 	reasoning?: string;
+	tokensPerSecond?: number;
 	images?: { data: string; filename: string }[]; // Store image data and filename
 }
 

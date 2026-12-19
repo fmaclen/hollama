@@ -168,5 +168,6 @@
 	"localStorageSaveFailed": "No s'ha pogut desar a localStorage",
 	"mainNavigation": "Navegació principal",
 	"contentSections": "Seccions de contingut",
-	"hollamaLogo": "Logotip de Hollama"
+	"hollamaLogo": "Logotip de Hollama",
+	"tokensPerSecond": "{rate} tokens/s"
 }

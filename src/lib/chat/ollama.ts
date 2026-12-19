@@ -108,7 +108,14 @@ export class OllamaStrategy implements ChatStrategy {
 		if (chatResponse.error) throw new Error(chatResponse.error);
 
 		const { content, thinking } = chatResponse.message ?? {};
-		if (content || thinking) onChunk({ content, reasoning: thinking });
+		const { eval_count, eval_duration } = chatResponse;
+		const tokensPerSecond =
+			chatResponse.done && eval_count && eval_duration
+				? eval_count / (eval_duration / 1e9)
+				: undefined;
+		if (content || thinking || tokensPerSecond) {
+			onChunk({ content, reasoning: thinking, tokensPerSecond });
+		}
 	}
 
 	async getModels(): Promise<Model[]> {

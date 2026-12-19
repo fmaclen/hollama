@@ -19,6 +19,21 @@ test.describe('Session interaction', () => {
 		promptTextarea = page.locator('.prompt-editor__textarea');
 	});
 
+	test('shows the response speed in tokens per second', async ({ page }) => {
+		await page.goto('/sessions/qbhc0q');
+		await chooseModel(page, MOCK_API_TAGS_RESPONSE.models[0].name);
+		await promptTextarea.fill('How fast are you?');
+
+		await mockCompletionResponse(page, {
+			...MOCK_SESSION_1_RESPONSE_1,
+			eval_count: 50,
+			eval_duration: 2_000_000_000
+		});
+		await page.keyboard.press('Enter');
+
+		await expect(page.getByTestId('session-tokens-per-second')).toHaveText('25.0 tokens/s');
+	});
+
 	test('sends message and receives response', async ({ page }) => {
 		await page.goto('/');
 		await page.getByRole('tab', { name: 'Sessions' }).click();
