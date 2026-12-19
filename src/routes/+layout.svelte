@@ -40,6 +40,10 @@
 	);
 
 	$effect(() => {
+		document.documentElement.style.fontSize = `${$settingsStore.userFontSize ?? 100}%`;
+	});
+
+	$effect(() => {
 		document.documentElement.setAttribute('lang', $settingsStore.userLanguage || 'en');
 	});
 

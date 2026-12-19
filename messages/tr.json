@@ -168,5 +168,10 @@
 	"unknownError": "Bilinmeyen hata",
 	"localStorageIsFull": "Yerel depolama dolu",
 	"localStorageFullDescription": "Tarayıcınızın depolama sınırına ulaştınız. Yer açmak için lütfen bazı oturumları, bilgileri veya tercihleri silin.",
-	"localStorageSaveFailed": "localStorage'a kaydedilemedi"
+	"localStorageSaveFailed": "localStorage'a kaydedilemedi",
+	"fontSize": "Yazı tipi boyutu",
+	"fontSizeSmall": "Küçük",
+	"fontSizeDefault": "Varsayılan",
+	"fontSizeLarge": "Büyük",
+	"fontSizeExtraLarge": "Çok büyük"
 }

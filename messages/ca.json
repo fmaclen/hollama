@@ -168,5 +168,10 @@
 	"localStorageSaveFailed": "No s'ha pogut desar a localStorage",
 	"mainNavigation": "Navegació principal",
 	"contentSections": "Seccions de contingut",
-	"hollamaLogo": "Logotip de Hollama"
+	"hollamaLogo": "Logotip de Hollama",
+	"fontSize": "Mida de la lletra",
+	"fontSizeSmall": "Petita",
+	"fontSizeDefault": "Per defecte",
+	"fontSizeLarge": "Gran",
+	"fontSizeExtraLarge": "Molt gran"
 }
