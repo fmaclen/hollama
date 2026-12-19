@@ -168,5 +168,10 @@
 	"unknownError": "Errore sconosciuto",
 	"localStorageIsFull": "L'archiviazione locale è piena",
 	"localStorageFullDescription": "Hai raggiunto il limite di archiviazione del browser. Elimina alcune sessioni, conoscenze o preferenze per liberare spazio.",
-	"localStorageSaveFailed": "Impossibile salvare in localStorage"
+	"localStorageSaveFailed": "Impossibile salvare in localStorage",
+	"fontSize": "Dimensione del carattere",
+	"fontSizeSmall": "Piccola",
+	"fontSizeDefault": "Predefinita",
+	"fontSizeLarge": "Grande",
+	"fontSizeExtraLarge": "Molto grande"
 }

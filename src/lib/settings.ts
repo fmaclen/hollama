@@ -20,6 +20,7 @@ export interface Settings {
 	autoCheckForUpdates: boolean;
 	userTheme: 'light' | 'dark';
 	userLanguage: Locale | null;
+	userFontSize?: number;
 	sidebarExpanded: boolean;
 	hollamaMetadata: HollamaMetadata;
 	reasoningLevels?: Record<string, ThinkLevel>;

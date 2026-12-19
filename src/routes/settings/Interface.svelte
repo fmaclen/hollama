@@ -8,6 +8,13 @@
 
 	let value: Locale = $state(getLocale());
 
+	let fontSize = $state(String($settingsStore.userFontSize ?? 100));
+
+	function changeFontSize() {
+		if (!fontSize) return;
+		$settingsStore.userFontSize = Number(fontSize);
+	}
+
 	function changeLanguage() {
 		if (!value) return;
 		$settingsStore.userLanguage = value;
@@ -37,6 +44,21 @@
 			{ value: 'tr', label: 'Türkçe' },
 			{ value: 'ka', label: 'ქართული' },
 			{ value: 'vi', label: 'Tiếng Việt' }
+		]}
+	/>
+
+	<FieldSelect
+		name="font-size"
+		label={m.fontSize()}
+		bind:value={fontSize}
+		allowClear={false}
+		allowSearch={false}
+		onChange={changeFontSize}
+		options={[
+			{ value: '90', label: m.fontSizeSmall() },
+			{ value: '100', label: m.fontSizeDefault() },
+			{ value: '115', label: m.fontSizeLarge() },
+			{ value: '130', label: m.fontSizeExtraLarge() }
 		]}
 	/>
 </Fieldset>

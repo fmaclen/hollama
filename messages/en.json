@@ -168,5 +168,10 @@
 	"unknownError": "Unknown error",
 	"localStorageIsFull": "Local storage is full",
 	"localStorageFullDescription": "You have reached the storage limit for your browser. Please delete some sessions, knowledge, or preferences to free up space.",
-	"localStorageSaveFailed": "Failed to save to localStorage"
+	"localStorageSaveFailed": "Failed to save to localStorage",
+	"fontSize": "Font size",
+	"fontSizeSmall": "Small",
+	"fontSizeDefault": "Default",
+	"fontSizeLarge": "Large",
+	"fontSizeExtraLarge": "Extra large"
 }

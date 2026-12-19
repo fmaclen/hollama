@@ -12,7 +12,10 @@
 	<script>
 		// We check and apply the color theme preference on initial load
 		// to prevent a flash of unstyled content
-		let theme = JSON.parse(localStorage.getItem('hollama-settings'))?.userTheme;
+		const settings = JSON.parse(localStorage.getItem('hollama-settings'));
+		if (settings?.userFontSize)
+			document.documentElement.style.fontSize = settings.userFontSize + '%';
+		let theme = settings?.userTheme;
 		if (theme) document.documentElement.setAttribute('data-color-theme', theme);
 		else {
 			theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';

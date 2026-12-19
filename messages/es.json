@@ -168,5 +168,10 @@
 	"unknownError": "Error desconocido",
 	"localStorageIsFull": "El almacenamiento local está lleno",
 	"localStorageFullDescription": "Has alcanzado el límite de almacenamiento de tu navegador. Elimina algunas sesiones, conocimiento o preferencias para liberar espacio.",
-	"localStorageSaveFailed": "No se pudo guardar en localStorage"
+	"localStorageSaveFailed": "No se pudo guardar en localStorage",
+	"fontSize": "Tamaño de fuente",
+	"fontSizeSmall": "Pequeño",
+	"fontSizeDefault": "Predeterminado",
+	"fontSizeLarge": "Grande",
+	"fontSizeExtraLarge": "Muy grande"
 }

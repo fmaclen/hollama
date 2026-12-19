@@ -168,5 +168,10 @@
 	"unknownError": "უცნობი შეცდომა",
 	"localStorageIsFull": "ლოკალური მეხსიერება სავსეა",
 	"localStorageFullDescription": "თქვენი ბრაუზერის მეხსიერების ლიმიტი ამოიწურა. სივრცის გასათავისუფლებლად წაშალეთ რამდენიმე სესია, ცოდნა ან პარამეტრი.",
-	"localStorageSaveFailed": "localStorage-ში შენახვა ვერ მოხერხდა"
+	"localStorageSaveFailed": "localStorage-ში შენახვა ვერ მოხერხდა",
+	"fontSize": "შრიფტის ზომა",
+	"fontSizeSmall": "მცირე",
+	"fontSizeDefault": "ნაგულისხმევი",
+	"fontSizeLarge": "დიდი",
+	"fontSizeExtraLarge": "ძალიან დიდი"
 }
