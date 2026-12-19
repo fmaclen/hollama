@@ -168,5 +168,6 @@
 	"unknownError": "未知错误",
 	"localStorageIsFull": "本地存储已满",
 	"localStorageFullDescription": "已达到浏览器的存储上限。请删除一些会话、知识或偏好设置以释放空间。",
-	"localStorageSaveFailed": "保存到 localStorage 失败"
+	"localStorageSaveFailed": "保存到 localStorage 失败",
+	"tokensPerSecond": "{rate} 词元/秒"
 }

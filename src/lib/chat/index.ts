@@ -23,6 +23,7 @@ export interface ChatRequest {
 export interface ChatChunk {
 	content?: string;
 	reasoning?: string;
+	tokensPerSecond?: number;
 }
 
 export interface ChatStrategy {

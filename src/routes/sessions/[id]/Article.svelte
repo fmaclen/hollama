@@ -104,6 +104,11 @@
 						{m.system()}
 					{/if}
 				</Badge>
+				{#if message.tokensPerSecond}
+					<span data-testid="session-tokens-per-second" class="article__rate">
+						{m.tokensPerSecond({ rate: message.tokensPerSecond.toFixed(1) })}
+					</span>
+				{/if}
 			</div>
 			<div class="article__interactive">
 				{#if retryIndex}
@@ -201,7 +206,11 @@
 	}
 
 	.article__role {
-		@apply text-center text-xs font-bold uppercase leading-7;
+		@apply flex items-center gap-x-2 text-center text-xs font-bold uppercase leading-7;
+	}
+
+	.article__rate {
+		@apply font-mono text-xs font-normal normal-case;
 	}
 
 	.attachment {

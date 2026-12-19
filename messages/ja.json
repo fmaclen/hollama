@@ -168,5 +168,6 @@
 	"unknownError": "不明なエラー",
 	"localStorageIsFull": "ローカルストレージがいっぱいです",
 	"localStorageFullDescription": "ブラウザのストレージ上限に達しました。空き容量を確保するため、セッション、ナレッジ、または環境設定をいくつか削除してください。",
-	"localStorageSaveFailed": "localStorageへの保存に失敗しました"
+	"localStorageSaveFailed": "localStorageへの保存に失敗しました",
+	"tokensPerSecond": "{rate} トークン/秒"
 }

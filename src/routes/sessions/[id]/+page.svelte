@@ -198,6 +198,7 @@
 			const images = msg.images?.map((img) => img.data);
 			return {
 				...msg,
+				tokensPerSecond: undefined,
 				images // Override images with just the data
 			};
 		});
@@ -233,10 +234,13 @@
 				}
 			);
 
+			let tokensPerSecond: number | undefined;
+
 			await strategy.chat(
 				chatRequest,
 				editor.abortController.signal,
-				async ({ content, reasoning }) => {
+				async ({ content, reasoning, tokensPerSecond: rate }) => {
+					if (rate) tokensPerSecond = rate;
 					if (reasoning) editor.reasoning += reasoning;
 					if (content) reasoningProcessor.processChunk(content);
 					await scrollToBottom();
@@ -249,7 +253,8 @@
 			const message: Message = {
 				role: 'assistant',
 				content: editor.completion,
-				reasoning: editor.reasoning
+				reasoning: editor.reasoning,
+				tokensPerSecond
 			};
 
 			session.messages = [...session.messages, message];
@@ -341,7 +346,13 @@
 		{#snippet nav()}
 			{#if !editor.isNewSession}
 				{#if !shouldConfirmDeletion}
-					<ButtonCopy content={JSON.stringify(session.messages, null, 2)} />
+					<ButtonCopy
+						content={JSON.stringify(
+							session.messages.map((message) => ({ ...message, tokensPerSecond: undefined })),
+							null,
+							2
+						)}
+					/>
 				{/if}
 				<ButtonDelete sitemap={Sitemap.SESSIONS} id={session.id} bind:shouldConfirmDeletion />
 			{/if}
